@@ -1,3 +1,9 @@
+# Table of Contents
+
+1. [Topic Title](#Topic-Title)
+
+2. [topic subtitle](#header-3)
+
 # Header 1
 
 | Information type | Description |
@@ -8,8 +14,8 @@
 
 ## Header 2
 
-[ohel94@gmail.com](mailto:ohel94@gmail.com)
-
 ## Header 3
 
 Welcome to the Writing-Samples wiki!
+
+[ohel94@gmail.com](mailto:ohel94@gmail.com)
