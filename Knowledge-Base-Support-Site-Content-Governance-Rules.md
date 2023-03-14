@@ -7,7 +7,7 @@
 4. [Revisions and Minor & Major Edits](#Revisions-and-Minor--Major-Edits)
 5. [Visibility for Specific Audiences](#Visibility-for-Specific-Audiences)
 6. [Flag as New Version](#Flag-as-New-Version)
-7. What happens if I’m not sure what to do?
+7. [What happens if I’m not sure what to do?](#what-happens-if-im-not-sure-what-to-do)
 
 
 ## Article Lifecycle
