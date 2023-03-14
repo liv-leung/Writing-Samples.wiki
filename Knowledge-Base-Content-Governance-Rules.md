@@ -1,5 +1,3 @@
-## Content Governance Rules
-
 ## Table of Contents
 1. [Article Lifestyle](#Article-Lifecycle)
 2. [Rule of Two](#Rule-of-Two)
