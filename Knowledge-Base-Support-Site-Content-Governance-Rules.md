@@ -78,7 +78,7 @@ Content reviewers should be unbiased and review articles based on their helpfuln
 
 ## Visibility for Specific Audiences
 
-* Some articles have visibility restricted to specific clients. If the article you are working on needs to be limited to one or two clients only, ensure that it is assigned to the correct data categories under “Restricted Articles,” in addition to the necessary regular data categories. If the client is not listed as an option under “Restricted Articles,” reach out to Kreg Sherbine for further assistance. We will create customer org-level profiles. Those profiles will be set to be able to view content in specific Data Categories. 
+* Some articles have visibility restricted to specific clients. If the article you are working on needs to be limited to one or two clients only, ensure that it is assigned to the correct data categories under “Restricted Articles,” in addition to the necessary regular data categories. If the client is not listed as an option under “Restricted Articles,” reach out to Liv Leung for further assistance. We will create customer org-level profiles. Those profiles will be set to be able to view content in specific Data Categories. 
   * ﻿As long as an article is tagged with the correct customer-specific Data Category, in addition to its navigational Data Category, visibility will work as desired.
 
 ## Revisions and Minor & Major Edits
@@ -94,6 +94,6 @@ Content reviewers should be unbiased and review articles based on their helpfuln
 
 ## What happens if I’m not sure what to do?
 If you are unclear what data category to assign an article to, if you don’t know what topic tag to use, or if you are not sure if an article is ready to be published - ask for help!
-Reach out directly to Kreg Sherbine or another member of the Knowledge Base team.
+Reach out directly to Liv Leung or another member of the Knowledge Base team.
 It is better to use the Rule of Two and seek guidance instead of publishing an article that you are not confident about.
 For example, incorrectly assigning a topic tag to an article may cause confusion for a client using the search functionality or relying on the chatbot because they may be unable to find the information they are looking for.
