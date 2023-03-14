@@ -1,12 +1,12 @@
 ## Table of Contents
-1. [Article Lifecycle](#Article-Lifecycle)
+1. [Article Life Cycle](#Article-Life-Cycle)
 2. [Rule of Two](#Rule-of-Two)
 3. [Tools and Functionalities in Salesforce Knowledge](#Tools-and-Functionalities-in-Salesforce-Knowledge)
 4. [Visibility for Specific Audiences](#Visibility-for-Specific-Audiences)
 5. [What happens if I’m not sure what to do?](#what-happens-if-im-not-sure-what-to-do)
 
 
-## Article Lifecycle
+## Article Life Cycle
 
 An article “life cycle” has been implemented to clarify where any given article is within the production process and which steps must still be completed before it can be published in the support site. The steps of this process are:
 
