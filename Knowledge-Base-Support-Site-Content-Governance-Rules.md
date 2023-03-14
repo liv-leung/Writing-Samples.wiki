@@ -4,10 +4,8 @@
 1. [Article Lifestyle](#Article-Lifecycle)
 2. [Rule of Two](#Rule-of-Two)
 3. [Tools and Functionalities in Salesforce Knowledge](#Tools-and-Functionalities-in-Salesforce-Knowledge)
-4. [Revisions and Minor & Major Edits](#Revisions-and-Minor--Major-Edits)
-5. [Visibility for Specific Audiences](#Visibility-for-Specific-Audiences)
-6. [Flag as New Version](#Flag-as-New-Version)
-7. [What happens if I’m not sure what to do?](#what-happens-if-im-not-sure-what-to-do)
+4. [Visibility for Specific Audiences](#Visibility-for-Specific-Audiences)
+5. [What happens if I’m not sure what to do?](#what-happens-if-im-not-sure-what-to-do)
 
 
 ## Article Lifecycle
@@ -45,6 +43,11 @@ When a card owner finishes a step, they should confirm the owner for the next st
 
 Content reviewers should be unbiased and review articles based on their helpfulness and clarity for the average reader of this content. They should ensure that the material they are reviewing is accurate based on the scientific standards established by the Science team and should raise flags if it potentially contradicts any other materials already available in Google Drive or on the Knowledge Base or if it requires additional re-working before it is ready for publication.
 
+### Revisions and Minor & Major Edits
+
+* Minor grammatical and/or syntactical revisions do not need to be reviewed by the Rule of Two.
+* Major re-works of articles, including additions or omissions of information, must be reviewed by a member of the Science team or other relevant SME to ensure content accuracy.
+
 ## Tools and Functionalities in Salesforce Knowledge
 
 * Initially, articles are in “Draft” mode before they are published and made visible to all internal users and external clients. When changes need to be made or additions added to an article, they need to be placed back into “Draft” mode.
@@ -76,21 +79,16 @@ Content reviewers should be unbiased and review articles based on their helpfuln
   * Visible to Partner
     * This box should remain unticked unless you are told otherwise.
 
-## Visibility for Specific Audiences
-
-* Some articles have visibility restricted to specific clients. If the article you are working on needs to be limited to one or two clients only, ensure that it is assigned to the correct data categories under “Restricted Articles,” in addition to the necessary regular data categories. If the client is not listed as an option under “Restricted Articles,” reach out to Liv Leung for further assistance. We will create customer org-level profiles. Those profiles will be set to be able to view content in specific Data Categories. 
-  * ﻿As long as an article is tagged with the correct customer-specific Data Category, in addition to its navigational Data Category, visibility will work as desired.
-
-## Revisions and Minor & Major Edits
-
-* Minor grammatical and/or syntactical revisions do not need to be reviewed by the Rule of Two.
-* Major re-works of articles, including additions or omissions of information, must be reviewed by a member of the Science team or other relevant SME to ensure content accuracy.
-
-## Flag as New Version
+### Flag as New Version
  
 * This feature saves a previous version of an article when a new version is published and assigns it the next sequential version number as an identifier.
 * For very minor updates like typo corrections, etc., uncheck this box.
 * For updates that might require us to check previously-published versions, leave the box checked.
+
+## Visibility for Specific Audiences
+
+* Some articles have visibility restricted to specific clients. If the article you are working on needs to be limited to one or two clients only, ensure that it is assigned to the correct data categories under “Restricted Articles,” in addition to the necessary regular data categories. If the client is not listed as an option under “Restricted Articles,” reach out to Liv Leung for further assistance. We will create customer org-level profiles. Those profiles will be set to be able to view content in specific Data Categories. 
+  * ﻿As long as an article is tagged with the correct customer-specific Data Category, in addition to its navigational Data Category, visibility will work as desired.
 
 ## What happens if I’m not sure what to do?
 If you are unclear what data category to assign an article to, if you don’t know what topic tag to use, or if you are not sure if an article is ready to be published - ask for help!
