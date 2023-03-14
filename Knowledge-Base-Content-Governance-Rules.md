@@ -1,5 +1,5 @@
 ## Table of Contents
-1. [Article Lifestyle](#Article-Lifecycle)
+1. [Article Lifecycle](#Article-Lifecycle)
 2. [Rule of Two](#Rule-of-Two)
 3. [Tools and Functionalities in Salesforce Knowledge](#Tools-and-Functionalities-in-Salesforce-Knowledge)
 4. [Visibility for Specific Audiences](#Visibility-for-Specific-Audiences)
