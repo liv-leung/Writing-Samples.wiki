@@ -106,7 +106,6 @@ Some articles have visibility restricted to specific clients. If the article you
 [[https://github.com/liv-leung/Writing-Samples/blob/main/Picture%202.jpg]]
 
 ## What happens if I’m not sure what to do?
-If you are unclear what data category to assign an article to, if you don’t know what topic tag to use, or if you are not sure if an article is ready to be published - ask for help!
-Reach out directly to Liv Leung or another member of the Knowledge Base team.
-It is better to use the Rule of Two and seek guidance instead of publishing an article that you are not confident about.
-For example, incorrectly assigning a topic tag to an article may cause confusion for a client using the search functionality or relying on the chatbot because they may be unable to find the information they are looking for.
+If you are unclear what data category to assign an article to, if you don’t know what topic tag to use, or if you are not sure if an article is ready to be published - ask for help! Reach out directly to Liv Leung or another member of the Knowledge Base team.
+
+It is better to use the Rule of Two and seek guidance instead of publishing an article that you are not confident about. For example, incorrectly assigning a topic tag to an article may cause confusion for a client using the search functionality or relying on the chatbot because they may be unable to find the information they are looking for.
