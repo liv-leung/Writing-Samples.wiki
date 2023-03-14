@@ -11,8 +11,7 @@ Any A-Teamer or client can recommend content changes. A-Teamers should use the [
 
 Science team members as well as others who may also hold specific background knowledge relevant to the proposed article should have the authority to draft content for Knowledge Base publication.
 
-In addition, members of the Knowledge Base team should have the authority to draft specific non-Scientific related content. 
-  * In special circumstances, a member of the Knowledge Base team may have the technical knowledge to draft scientific content. If the proposed article may benefit from their input, they should still coordinate with members of the Science team to ensure accuracy.
+In addition, members of the Knowledge Base team should have the authority to draft specific non-Scientific related content. In special circumstances, a member of the Knowledge Base team may have the technical knowledge to draft scientific content. If the proposed article may benefit from their input, they should still coordinate with members of the Science team to ensure accuracy.
 
 Articles should be drafted in Microsoft Word or Google Docs for easy collaboration between multiple people during the Content and Standards reviews. Upon final approval, the article should be shared with a team member with Salesforce publishing rights, if they do not already have access to it. 
 
@@ -34,4 +33,4 @@ All proposed changes should be communicated through Microsoft Word or Google Doc
 
 Suggested or desired updates to the front-end user experience should be given to the Knowledge Base team for further consideration. From there, the team should discuss how feasible the request is or if it is beneficial to the overall needs of the support site. 
 
-Team member 1, Team member 2, or Liv should be the main “controllers” of front-end user experience. Any changes to the site require a republish, which must be approved by at least one of these controllers.
+Team member 1, Team member 2, or Liv should be the main “controllers” of the front-end user experience. Any changes to the site require a republish, which must be approved by at least one of these controllers.
