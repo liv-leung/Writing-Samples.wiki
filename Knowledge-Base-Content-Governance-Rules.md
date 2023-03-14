@@ -54,6 +54,9 @@ Content reviewers should be unbiased and review articles based on their helpfuln
   * If it is unclear which data category an article should be assigned to, you, as the editor, are responsible for seeking guidance from a member of the Knowledge Base team.
 ### Uploading Images
 * Images should be uploaded directly into Salesforce via the “Upload Images” icon within the editing toolbar.
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/Picture%201.png]]
+
 * Unless you have no other options, do not copy/paste the image into the editing box. This will lead to issues with resizing when a client is using a smaller or larger than average browser.
 * Once you have uploaded the image/s and saved your article, review the changes by viewing the article in the frontend. Occasionally, the formatting may appear sufficient in the backend but must be adjusted once you view the final published article on the actual site.
 ### Tags (How articles become visible)
