@@ -72,7 +72,7 @@ It is imperative that editors place articles within the correct data categories 
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/draftpage.jpg]]
 
-2. Select “Articles” and then select the relevant category (Training, Measures, Projects etc.) From the dropdown, choose the relevant subcategory. If the subcategory needed is not available, reach out to Liv Leung. Select “Save.”
+2. Select “Articles” and then select the relevant category (Training, Measures, Projects etc.) From the dropdown, choose the relevant subcategory. Select “Save.”
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/categories.jpg]]
 
