@@ -62,7 +62,7 @@ Once you have checked the visibility boxes needed for your article, save the art
 ## Publishing Your Work
 ### Data Categories
 
-Once you save your article, you will be redirected to the article page. At this point, your content is still in draft mode and is not yet visible on the front end Support Site. Before you can publish, you must assign the relevant data categories to the article. 
+Once you save your article, you will be redirected to the article page. At this point, your content is still in draft mode and is not yet visible in the front end Support Site. Before you can publish, you must assign the relevant data categories to the article. 
 
 It is imperative that editors place articles within the correct data categories before publishing them or they risk navigation errors that may be confusing for the client.
 
