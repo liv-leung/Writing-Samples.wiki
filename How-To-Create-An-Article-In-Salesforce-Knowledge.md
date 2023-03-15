@@ -11,7 +11,7 @@ This guide will walk you through the process of creating your first article in S
 Salesforce Knowledge is a digital knowledge management system that enables you to create, manage, and publish content to a Salesforce-hosted support site. It gives you the freedom to personalize your company's knowledge base to meet the needs of your clients and internal users, including who can view specific articles and how content is organized. The streamlined navigation system also allows users to find specific resources quickly and efficiently. 
 
 ## How to Access Salesforce Knowledge
-1. Begin by opening Salesforce through the Okta tile menu.
+1. Begin by opening Salesforce through the Okta tile menu
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/oktasf.jpg]]
 
