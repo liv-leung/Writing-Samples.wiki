@@ -15,24 +15,24 @@ Salesforce Knowledge is a digital knowledge management system that enables you t
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/oktasf.jpg]]
 
-3. Once in Salesforce, navigate to the nine-dot menu on the left side of the page and search for "Knowledge." Select "Knowledge" under Items.
+3. Once in Salesforce, navigate to the nine-dot menu on the left side of the page and search for "Knowledge." Select "Knowledge" under Items
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/findknowledge.jpg]]
 
-4. Once in "Knowledge," you are ready to create your first article.
+4. Once in "Knowledge," you are ready to create your first article
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/sfbackendempty.jpg]]
 
 ## Creating A Draft
-1. To create a draft, select "New."
+1. To create a draft, select "New"
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/sfclicknew.jpg]]
 
-2. Choose “Standard Article Layout" when prompted to select a record type.
+2. Choose “Standard Article Layout" when prompted to select a record type
 
-3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on your input. 
+3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on your input
 
-4. Select the “Edit” button to enable the text box. You can now add your content. 
+4. Select the “Edit” button to enable the text box. You can now add your content
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/articleinbox.jpg]]
 
@@ -76,11 +76,11 @@ Once you save your article, you will be redirected to the article page. At this 
 
 Tip: It is imperative that editors place articles within the correct data categories before publishing them or they risk navigation errors that may be confusing for the client.
 
-1. Within the "Categories" box on the right side of the page, select the down arrow and then select "Edit."
+1. Within the "Categories" box on the right side of the page, select the down arrow and then select "Edit"
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/draftpage.jpg]]
 
-2. Select “Articles” and then select the relevant category (Training, Measures, Projects etc.) From the dropdown, choose the relevant subcategory. Select “Save.”
+2. Select “Articles” and then select the relevant category (Training, Measures, Projects etc.) From the dropdown, choose the relevant subcategory. Select “Save”
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/categories.jpg]]
 
@@ -90,18 +90,18 @@ Tip: It is imperative that editors place articles within the correct data catego
 
 You are now ready to publish your article to the Support Site.
 
-1. Select the down arrow next to the “Edit” button and select "Publish."
+1. Select the down arrow next to the “Edit” button and select "Publish"
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/publisharticle.png]]
 
-2. You can publish immediately or on a specific date. You will also see an option called "Flag as New Version." 
-    * This feature saves a previous version of an article when a new version is published and assigns it the next sequential version number as an identifier. 
+2. You can publish immediately or on a specific date. You will also see an option called "Flag as New Version" 
+    * This feature saves a previous version of an article when a new version is published and assigns it the next sequential version number as an identifier
       * For minor updates such as typo corrections, leave this box unchecked
       * For updates that might require us to check previously-published versions, leave the box checked
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/publisharticle1.png]]
 
-3. Select "Publish."
+3. Select "Publish"
 
 Once you have published your article, navigate to the front end Support Site to review that all images are spaced correctly, links function as expected, and tables are properly formatted.
 
