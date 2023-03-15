@@ -28,11 +28,11 @@ This guide will walk you through the process of creating your first article in S
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/sfclicknew.jpg]]
 
-2.
+2. When prompted to select a record type, choose “Standard Article Layout.”
 
-3.
+3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on this. Then click the “Edit” button and add your content.
 
-4.
+[[https://github.com/liv-leung/Writing-Samples/blob/main/articleinbox.jpg]]
 
 5.
 
