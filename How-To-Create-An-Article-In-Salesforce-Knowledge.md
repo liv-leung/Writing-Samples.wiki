@@ -52,7 +52,8 @@ Salesforce has a 1 MB size limit on all graphics, including gifs. If your articl
 3. Upload your images into the media bin
 4. Drag the images from the media bin onto the media timeline
 5. Adjust the image duration as needed and ensure that each image is connected to each other with no spaces between them
-6. Export your project as a local .Gif file and save it to your computer
+6. Export your project as a local file
+7. A dialog box will appear. Name your file and use the file type drop down menu to export it as a .Gif
 7. Upload the file into Salesforce as a normal image
 
 ## Article Visibility
