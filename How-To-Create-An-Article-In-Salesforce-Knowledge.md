@@ -24,15 +24,15 @@ Salesforce Knowledge is a digital knowledge management system that enables you t
 [[https://github.com/liv-leung/Writing-Samples/blob/main/sfbackendempty.jpg]]
 
 ## Creating A Draft
-1. To create a draft, navigate to the upper right hand corner of the page and select "New."
+1. To create a draft, select "New."
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/sfclicknew.jpg]]
 
-2. When prompted to select a record type, choose “Standard Article Layout.”
+2. Choose “Standard Article Layout" when prompted to select a record type.
 
 3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on your input. 
 
-4. Select the “Edit” button and add your content into the text box.
+4. Select the “Edit” button to enable the text box. You can now add your content. 
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/articleinbox.jpg]]
 
@@ -42,22 +42,22 @@ Images must be uploaded directly into Salesforce via the “Upload Images” ico
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/uploadimagesf.jpg]]
 
-Additionally, images may appear larger than necessary within the text box. However, there is no need to edit them as they will automatically be resized to the appropriate dimensions when the article is published.
+Tip: Images may appear larger than necessary within the text box. There is no need to edit them as they will automatically be resized to the appropriate dimensions when the article is published.
+
+#### Gifs
+
+
 
 ## Article Visibility
 
-Once you are satisfied with your article and are ready to save it, proceed to the bottom of the text box. Above the "Save" button, you will see 4 check boxes which enable different levels of article visibility for internal and external users. 
+Once you are satisfied with your article and are ready to save it, scroll to the bottom of the text box. You will see 4 check boxes which enable different levels of article visibility for internal and external users. 
 
-* Visible In Internal App 
-  * This box enables article visibility for all internal staff and is ticked by default
-* Visible In Public Knowledge Base
-  * This box makes articles visible to unauthenticated users and should remain unticked unless stated otherwise
-* Visible to Customer
-  * This box should be ticked for any article that needs to be visible to external users
-* Visible to Partner 
-  * This box should remain unticked unless stated otherwise
+1. Visible In Internal App - Makes articles visible to all internal staff and is ticked by default
+2. Visible In Public Knowledge Base - Makes articles visible to unauthenticated users and should remain unticked unless stated otherwise
+3. Visible to Customer - Should be ticked for any article that needs to be visible to external users
+4. Visible to Partner - Should remain unticked unless stated otherwise
 
-Once you have checked the visibility boxes needed for your article, save the article. 
+Once you have checked the visibility boxes needed for your article, select "Save."
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/savepic.png]]
 
@@ -66,7 +66,7 @@ Once you have checked the visibility boxes needed for your article, save the art
 
 Once you save your article, you will be redirected to the article page. At this point, your content is still in draft mode and is not yet visible in the front end Support Site. Before you can publish, you must assign the relevant data categories to the article. 
 
-It is imperative that editors place articles within the correct data categories before publishing them or they risk navigation errors that may be confusing for the client.
+Tip: It is imperative that editors place articles within the correct data categories before publishing them or they risk navigation errors that may be confusing for the client.
 
 1. Within the "Categories" box on the right side of the page, select the down arrow and then select "Edit."
 
