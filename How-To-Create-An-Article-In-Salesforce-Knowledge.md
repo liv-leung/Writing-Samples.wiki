@@ -36,7 +36,7 @@ Salesforce Knowledge is a digital knowledge management system that enables you t
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/articleinbox.jpg]]
 
-### Uploading Images
+### Uploading Images and Gifs
 #### Images
 Images must be uploaded directly into Salesforce via the “Upload Images” icon within the editing toolbar. While images that are copy/pasted into your article from another location may appear in the text box as expected, they will not be visible in the front end.
 
