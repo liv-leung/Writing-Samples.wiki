@@ -1,12 +1,11 @@
 This guide will walk you through the process of creating your first article in Salesforce Knowledge, including how to upload images, how to select the appropriate Data Category, and understanding the different options for article visibility. It will also touch on the basics of editing in Salesforce Knowledge. 
 
 ## Table of Contents
-1. [What is Salesforce Knowledge?](#)
-1. [How to Access Salesforce Knowledge](#)
-2. [Creating A Draft](#)
-3. [Uploading Images](#)
-4. [Data Categories](#)
-5. [Article Visibility](#)
+1. [What is Salesforce Knowledge?](#What-is-Salesforce-Knowledge)
+2. [How to Access Salesforce Knowledge](#How-to-Access-Salesforce-Knowledge)
+3. [Creating A Draft](#Creating-A-Draft)
+4. [Article Visibility](#Article-Visibility)
+5. [Data Categories](#Data-Categories)
 
 ## What is Salesforce Knowledge?
 
@@ -30,19 +29,40 @@ This guide will walk you through the process of creating your first article in S
 
 2. When prompted to select a record type, choose “Standard Article Layout.”
 
-3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on this. Then click the “Edit” button and add your content.
+3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on this. Then click the “Edit” button and add your content into the text box.
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/articleinbox.jpg]]
 
-5.
+### Uploading Images
+#### Images
+Images must be uploaded directly into Salesforce via the “Upload Images” icon within the editing toolbar. While images that are copy/pasted into your article from another location may appear in the text box as expected, they will not be visible in the front end.
 
-## Uploading Images
+[[https://github.com/liv-leung/Writing-Samples/blob/main/uploadimagesf.jpg]]
 
+Additionally, images may appear larger than necessary within the text box. However, there is no need to edit them as they will automatically be resized to the appropriate dimensions when the article is published.
+
+## Article Visibility
+
+Once you are satisfied with your article and are ready to save it, proceed to the bottom of the text box. Above the "Save" button, you will see 4 check boxes which enable different levels of article visibility for internal and external users. 
+
+* Visible In Internal App 
+  * This box enables article visibility for all internal staff and is ticked by default
+* Visible In Public Knowledge Base
+  * This box makes articles visible to unauthenticated users and should remain unticked unless stated otherwise
+* Visible to Customer
+  * This box should be ticked for any article that needs to be visible to external users
+* Visible to Partner 
+  * This box should remain unticked unless stated otherwise
+
+Once you have checked the visibility boxes needed for your article, save the article. 
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/savepic.png]]
 
 ## Data Categories
 
 
-## Article Visibility
+
+
 
 
 
