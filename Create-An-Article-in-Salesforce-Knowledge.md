@@ -24,7 +24,17 @@ This guide will walk you through the process of creating your first article in S
 [[https://github.com/liv-leung/Writing-Samples/blob/main/sfbackendempty.jpg]]
 
 ## Creating A Draft
+1. To create a draft, navigate to the upper right hand corner of the page and click "New."
 
+[[https://github.com/liv-leung/Writing-Samples/blob/main/sfclicknew.jpg]]
+
+2.
+
+3.
+
+4.
+
+5.
 
 ## Uploading Images
 
