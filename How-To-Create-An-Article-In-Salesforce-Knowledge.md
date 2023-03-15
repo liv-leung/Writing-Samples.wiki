@@ -30,7 +30,9 @@ Salesforce Knowledge is a digital knowledge management system that enables you t
 
 2. When prompted to select a record type, choose “Standard Article Layout.”
 
-3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on this. Then select the “Edit” button and add your content into the text box.
+3. Enter your article's name into the "Title" field. The URL Name field will automatically populate based on your input. 
+
+4. Select the “Edit” button and add your content into the text box.
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/articleinbox.jpg]]
 
@@ -78,23 +80,22 @@ It is imperative that editors place articles within the correct data categories 
 
 ### How to Publish Your Content
 
-You are now ready to publish your article.
+You are now ready to publish your article to the Support Site.
 
 1. Select the down arrow next to the “Edit” button and select "Publish."
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/publisharticle.png]]
 
-2. You have the option to publish immediately or on a specific date, depending on the article. You will also see an option called "Flag as New Version." 
-
-* This feature saves a previous version of an article when a new version is published and assigns it the next sequential version number as an identifier. 
-  * For minor updates such as typo corrections, leave this box unchecked
-  * For updates that might require us to check previously-published versions, leave the box checked
+2. You can publish immediately or on a specific date. You will also see an option called "Flag as New Version." 
+    * This feature saves a previous version of an article when a new version is published and assigns it the next sequential version number as an identifier. 
+      * For minor updates such as typo corrections, leave this box unchecked
+      * For updates that might require us to check previously-published versions, leave the box checked
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/publisharticle1.png]]
 
 3. Select "Publish."
 
-Once you It is also good practice to review the support site after publishing your article to ensure that all editing is sufficient, images are spaced correctly, and any links function as expected. 
+Once you have published your article, navigate to the front end Support Site to review that all images are spaced correctly, links function as expected, and tables are properly formatted.
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/Screenshot%202023-03-14%20at%2021.23.24.png]]
 
