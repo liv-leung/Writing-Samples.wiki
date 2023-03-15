@@ -1,11 +1,11 @@
-This guide will walk you through the process of creating your first article in Salesforce Knowledge, including how to upload images, how to select the appropriate Data Category, and understanding the different options for article visibility. It will also touch on the basics of editing in Salesforce Knowledge. 
+This guide will walk you through the process of creating your first article in Salesforce Knowledge, including how to upload images, how to select the appropriate Data Category, and understanding the different options for article visibility. It also includes specific tips to make the article publication process more efficient and streamlined. 
 
 ## Table of Contents
 1. [What is Salesforce Knowledge?](#What-is-Salesforce-Knowledge)
 2. [How to Access Salesforce Knowledge](#How-to-Access-Salesforce-Knowledge)
 3. [Creating A Draft](#Creating-A-Draft)
 4. [Article Visibility](#Article-Visibility)
-5. [Data Categories](#Data-Categories)
+5. [Publishing Your Work](#Publishing-Your-Work)
 
 ## What is Salesforce Knowledge?
 Salesforce Knowledge is a digital knowledge management system that enables you to create, manage, and publish content to a Salesforce-hosted support site. It gives you the freedom to personalize your company's knowledge base to meet the needs of your clients and internal users, including who can view specific articles and how content is categorized. The streamlined navigation system also allows users to find specific resources quickly and efficiently. 
@@ -59,9 +59,42 @@ Once you have checked the visibility boxes needed for your article, save the art
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/savepic.png]]
 
-## Data Categories
+## Publishing Your Work
+### Data Categories
 
+Once you save your article, you will be redirected to the article page. At this point, your content is still in draft mode and is not yet visible on the front end Support Site. Before you can publish, you must assign the relevant data categories to the article. 
 
+It is imperative that editors place articles within the correct data categories before publishing them or they risk navigation errors that may be confusing for the client.
+
+1. Within the "Categories" box on the right side of the page, click the down arrow and then select "Edit."
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/draftpage.jpg]]
+
+2. Select “Articles” and then select the relevant category (Training, Measures, Projects etc.) From the dropdown, choose the relevant subcategory. If the subcategory needed is not available, reach out to Liv Leung. Click “Save.”
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/categories.jpg]]
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/categoriesbox.png]]
+
+### How to Publish Your Content
+
+1. Click the down arrow next to the “Edit” button and select "Publish."
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/publisharticle.png]]
+
+2. You have the option to publish immediately or on a specific date, depending on the article. You will also see an option called "Flag as New Version." 
+
+* This feature saves a previous version of an article when a new version is published and assigns it the next sequential version number as an identifier. 
+  * For minor updates such as typo corrections, leave this box unchecked
+  * For updates that might require us to check previously-published versions, leave the box checked
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/publisharticle1.png]]
+
+It is also good practice to review the support site after publishing your article to ensure that all editing is sufficient, images are spaced correctly, and any links function as expected. 
+
+[[https://github.com/liv-leung/Writing-Samples/blob/main/Screenshot%202023-03-14%20at%2021.23.24.png]]
+
+Congratulations! You have now successfully published your first article to the Support Site.
 
 
 
