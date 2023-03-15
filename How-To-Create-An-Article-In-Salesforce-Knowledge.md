@@ -19,7 +19,7 @@ Salesforce Knowledge is a digital knowledge management system that enables you t
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/findknowledge.jpg]]
 
-4. Once in the Knowledge Base, you are ready to create your first article.
+4. Once in "Knowledge," you are ready to create your first article.
 
 [[https://github.com/liv-leung/Writing-Samples/blob/main/sfbackendempty.jpg]]
 
@@ -45,8 +45,15 @@ Images must be uploaded directly into Salesforce via the “Upload Images” ico
 Tip: Images may appear larger than necessary within the text box. There is no need to edit them as they will automatically be resized to the appropriate dimensions when the article is published.
 
 #### Gifs
+Salesforce has a 1 MB size limit on all graphics, including gifs. If your article requires gifs, you can get around the size restriction by following these steps in Camtasia:
 
-
+1. Identify several relevant images for your project
+2. Open Camtasia
+3. Upload your images into the media bin
+4. Drag the images from the media bin onto the media timeline
+5. Adjust the image duration as needed and ensure that each image is connected to each other with no spaces between them
+6. Export your project as a local .Gif file and save it to your computer
+7. Upload the file into Salesforce as a normal image
 
 ## Article Visibility
 
