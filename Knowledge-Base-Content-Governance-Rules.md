@@ -12,16 +12,16 @@ This is an internal-only guide for stakeholders of the Knowledge Base team. It i
 
 ## Article Life Cycle
 
-An article “life cycle” has been implemented to clarify where any given article is within the production process and which steps must still be completed before it can be published in the support site. The steps of this process are:
+An article “life cycle” has been implemented to clarify where any given article is within the production process and which steps must still be completed before it can be published on the support site. The steps of this process are:
 
 1. New Request
 2. Development - Distant Future
 3. Development - Near Future
 4. Development - In Progress
 5. Writing
-6. Review Content - Articles in this stage are being reviewed and refined to ensure scientific accuracy
-7. Review Standards - Articles in this stage are being reviewed against the style guide for grammatical and syntactical consistency
-8. Publish - Articles have been reviewed by multiple members of the Knowledge Base team and relevant members of the Science team and it has been determined that the article is ready for publication
+6. Review Content - The article is being reviewed for scientific accuracy
+7. Review Standards - The article is being reviewed against the style guide for grammatical and syntactical consistency
+8. Publish - The Knowledge Base and Science teams have approved the article for publication
 9. Done
 
 We track this on [Monday.com](https://monday.com/). The board also includes a category for “No Action Needed,” when we start a concept or article through the process and later determine it does not require publication.
@@ -34,7 +34,7 @@ When a card owner finishes a step, they should confirm the owner for the next st
 
 ## Rule of Two
 
-If possible, articles should be reviewed by two separate people to ensure consistency of standards and grammatical accuracy. Ideally, this would be a member of the Knowledge team and a member of the Science team to verify:
+If possible, two separate people should review one article to ensure consistency of standards and grammatical accuracy. Ideally, this would be a member of the Knowledge team and a member of the Science team to verify:
   1. Content accuracy (Science)
   2. Style standards (Knowledge)
   3. General formatting (Knowledge + Science)
@@ -58,7 +58,7 @@ If Salesforce states that the article is published but you do not have the optio
 It is imperative that editors place articles within the correct data categories before publishing them or they risk navigation errors that may be confusing for the client. If it is unclear which data category an article should be assigned to, you, as the editor, are responsible for seeking guidance from a member of the Knowledge Base team.
 
 ### Tags (How articles become visible)
-Once an article has been assigned the relevant data categories and is published, it becomes visible in the support site. However, it needs to be given topic “tags” before clients are able to interact with the content.
+Once an article has been assigned the relevant data categories and is published, it becomes visible on the support site. However, it needs to be given topic “tags” before clients can interact with the content.
 
 Tip: the Data Category is the “map” the article uses to find its “home.” Topic tags are the “keys” that open the door.
 
@@ -81,6 +81,6 @@ Some articles have visibility restricted to specific clients. If the article you
 [[https://github.com/liv-leung/Writing-Samples/blob/main/Picture%202.jpg]]
 
 ## What happens if I’m not sure what to do?
-If you are unclear what data category to assign an article to, if you don’t know what topic tag to use, or if you are not sure if an article is ready to be published - ask for help! Reach out directly to Liv Leung or another member of the Knowledge Base team.
+If you are unclear about what data category to assign an article to, if you don’t know what topic tag to use, or if you are not sure if an article is ready to be published - ask for help! Reach out directly to Liv Leung or another member of the Knowledge Base team.
 
-It is better to use the Rule of Two and seek guidance instead of publishing an article that you are not confident about. For example, incorrectly assigning a topic tag to an article may cause confusion for a client using the search functionality or relying on the chatbot because they may be unable to find the information they are looking for.
+It is better to use the Rule of Two and seek guidance instead of publishing an article that you are not confident about. For example, incorrectly assigning a topic tag to an article may confuse a client using the search functionality or relying on the chatbot because they may be unable to find the information they are looking for.
