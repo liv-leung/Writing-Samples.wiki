@@ -1,4 +1,4 @@
-This guide will walk you through creating your first article in Salesforce Knowledge. You will learn about article visibility, how to upload images, and Data Categories. You will also learn tips that will make publishing your content quicker and more efficient.
+This guide will walk you through creating your first article in Salesforce Knowledge. You will learn about article visibility, how to upload images, and how to manage Data Categories. You will also learn tips that will make publishing your content quicker and more efficient.
 
 ## Table of Contents
 1. [What is Salesforce Knowledge?](#What-is-Salesforce-Knowledge)
