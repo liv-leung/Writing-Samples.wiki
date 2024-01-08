@@ -8,6 +8,6 @@ As a customer success professional, I am passionate about being the client's voi
 
 Academically, I am seeking to pursue a Masters degree in Sociology because I want to research the intersection between childhood development and climate change.
 
-Outside of work, I'm a movie buff who loves to snowboard, sing, and hike in the national parks. I am also an avid collector of mugs, a museum aficionado, and an advocate for the Oxford comma. I hold dual US/Canadian citizenship.
+Outside of work, I'm a movie buff who loves to snowboard, sing, and hike in the national parks. I am also an avid collector of mugs, a museum aficionado, and an advocate for the Oxford comma. I hold dual US/Canadian citizenship and a valid UK work visa.
 
-I can be reached at [ohel94@gmail.com](ohel94@gmail.com) or on <a href="https://www.linkedin.com/in/olivialeung94/">Linkedin</a>.
+I can be reached at [liv.leung94.com](ohel94@gmail.com) or on <a href="https://www.linkedin.com/in/livleung/">Linkedin</a>.
