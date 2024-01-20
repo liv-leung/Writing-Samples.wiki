@@ -21,7 +21,7 @@ Content shared to Authoring can be used for collaboration between users and for 
 1. Within the _Item Filters_ panel, expand the **Libraries** filter option.
 1. Select either the **Items Shared With Me** or **Tests Shared With Me** libraries. Click **Apply Filters**. The content table will update automatically.
 
-(image here)
+![Item Filters Panel](https://github.com/liv-leung/Writing-Samples/assets/70977608/8863d2a6-73f8-47e3-ad22-d5611a44f2b6)
 
 ## Share to TDS
 Sharing to TDS allows users to grant other users permission to administer a published test in TDS. This is particularly helpful when creating a common assessment that other educators need to administer to students.
@@ -36,4 +36,4 @@ You can administer a shared assessment through the following steps:
 1. From the testing category page, select **Tests Shared With Me** at the bottom of the testing category options.
 1. Select the relevant assessment from the available options.
 
-(image here)
+![Test Selection Window](https://github.com/liv-leung/Writing-Samples/assets/70977608/51f13063-7507-47cb-bca0-b130ea77434a)
