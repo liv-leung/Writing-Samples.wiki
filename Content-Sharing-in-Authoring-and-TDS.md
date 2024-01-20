@@ -1,0 +1,39 @@
+# Content Sharing in Authoring and TDS
+
+Content in Authoring can be shared between users in two primary ways:
+
+* **Share in Authoring**, which allows other users to View, Edit, or Publish your content.
+* **Share to TDS**, which allows other users to administer tests you have created.
+
+A user’s specific sharing permissions are dependent upon both their individual TIDE user role, as well as the status of the content that needs to be shared.
+
+## Share in Authoring
+Content shared to Authoring can be used for collaboration between users and for finalizing items and tests.
+
+* Both items and tests can be shared.
+* Both Draft and Published content can be shared.
+  * _For Draft content_: users can grant other users permission to View, Edit, or Publish the content.
+  * _For Published content_: users can grant other users permission to View the content only, as no additional changes can be made to Published content.
+* Shared content is only accessible in Authoring, regardless of user roles.
+
+### To access content Shared in Authoring:
+1. Log in to Authoring and click either the **Items** or **Tests** tabs. The _Item Filters_ panel opens automatically.
+1. Within the _Item Filters_ panel, expand the **Libraries** filter option.
+1. Select either the **Items Shared With Me** or **Tests Shared With Me** libraries. Click **Apply Filters**. The content table will update automatically.
+
+(image here)
+
+## Share to TDS
+Sharing to TDS allows users to grant other users permission to administer a published test in TDS. This is particularly helpful when creating a common assessment that other educators need to administer to students.
+* Only Published tests can be Shared to TDS.
+* Shared content will only be available in TDS.
+
+### To Access Tests Shared to TDS
+Once a test is Shared to TDS, the shared user can only access this assessment in TDS. These tests will be available in a new TDS test category called **Tests Shared With Me**.
+
+You can administer a shared assessment through the following steps:
+1. Log in to TDS. The _**Test Selection**_ window opens automatically. If the _**Test Selection**_ window is not open, click **Select Tests** in the top-right corner of the TA Site.
+1. From the testing category page, select **Tests Shared With Me** at the bottom of the testing category options.
+1. Select the relevant assessment from the available options.
+
+(image here)
