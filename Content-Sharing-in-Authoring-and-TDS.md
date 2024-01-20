@@ -16,7 +16,7 @@ Content shared to Authoring can be used for collaboration between users and for 
   * _For Published content_: users can grant other users permission to View the content only, as no additional changes can be made to Published content.
 * Shared content is only accessible in Authoring, regardless of user roles.
 
-### To access content Shared in Authoring:
+### To Access Content Shared in Authoring:
 1. Log in to Authoring and click either the **Items** or **Tests** tabs. The _Item Filters_ panel opens automatically.
 1. Within the _Item Filters_ panel, expand the **Libraries** filter option.
 1. Select either the **Items Shared With Me** or **Tests Shared With Me** libraries. Click **Apply Filters**. The content table will update automatically.
