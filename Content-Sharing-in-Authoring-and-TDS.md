@@ -1,3 +1,6 @@
+This is an excerpt from the client-facing user guide for Authoring, one of five products that I oversee and manage as a Technical Writer at Cambium Learning Group. It is part of a larger section which guides users on how to share content with each other within two systems, Authoring and TDS. 
+***
+
 # Content Sharing in Authoring and TDS
 
 Content in Authoring can be shared between users in two primary ways:
